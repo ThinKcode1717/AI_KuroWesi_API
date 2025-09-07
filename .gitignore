@@ -1,0 +1,26 @@
+python_api
+
+# Virtual environment
+venv/
+.env/
+
+# Dataset / Model hasil training
+data/
+*.csv
+*.xlsx
+*.pkl
+*.h5
+*.pt
+
+# Cache & temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.log
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
